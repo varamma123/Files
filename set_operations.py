@@ -1,0 +1,18 @@
+n1=int(input('enter the number of elements in the set1:'))
+number1=set()
+for i in range(n1):
+    num1=int(input(f"enter the {i+1} element:"))
+    number1.add(num1)
+print("set1:",number1)
+n2=int(input('enter the number of elements in the set2:'))
+number2=set()
+for i in range(n2):
+    num2=int(input(f"enter the {i+1} element:"))
+    number2.add(num2)
+print("set2:",number2)
+print("union:",number1.union(number2))
+print("intersection:",number1&number2)
+number1.add(7)
+print("adding 7 to the set1:",number1)
+number2.remove(2)
+print("removing 2 in the set2:",number2)

@@ -1,0 +1,5 @@
+numbers=(11,23,45,87,24)
+print("tuple:",numbers)
+list=list(numbers)
+print("tuple to list:",list)
+print("sorted list:",sorted(numbers))
